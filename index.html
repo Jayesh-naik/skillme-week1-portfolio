@@ -11,20 +11,34 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="#" class="brand">Jayesh.naik</a>
-      <button
-        type="button"
-        class="menu-toggle"
-        id="menu-toggle"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="primary-nav"
-      >
-        <span class="hamburger-lines" aria-hidden="true"></span>
-      </button>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+        >
+          🌙 Dark
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="hamburger-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+
       <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#github-repos">GitHub Repos</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -77,6 +91,30 @@
       </div>
     </section>
 
+    <section id="github-repos" class="section repos-section">
+      <div class="container">
+        <div class="section-head repos-head">
+          <div>
+            <p class="eyebrow">Live from GitHub</p>
+            <h2>My GitHub Repos</h2>
+          </div>
+          <select
+            id="language-filter"
+            class="language-filter"
+            aria-label="Filter repositories by language"
+            hidden
+          >
+            <option value="all">All Languages</option>
+          </select>
+        </div>
+
+        <p id="repos-status" class="repos-status" aria-live="polite">
+          Loading repositories...
+        </p>
+        <div id="repos-container" class="repos-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
     <section id="contact" class="section contact-section">
       <div class="container contact-box">
         <div>
@@ -111,6 +149,7 @@
             <ul>
               <li><a href="#about">About</a></li>
               <li><a href="#projects">Projects</a></li>
+              <li><a href="#github-repos">GitHub Repos</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
